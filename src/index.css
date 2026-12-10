@@ -1,0 +1,255 @@
+@import 'katex/dist/katex.min.css';
+
+:root {
+  --bg-page: #fafaf9;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f4f5;
+  --bg-hover: #eceef1;
+  --bg-active: #eef2ff;
+  --bg-callout: #f8fafc;
+  --border: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-text: #4338ca;
+  --code-bg: #f4f4f5;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 16px 40px -12px rgba(0, 0, 0, 0.18);
+  --sidebar-width: 288px;
+  --header-height: 56px;
+}
+
+html.dark {
+  --bg-page: #0b0d12;
+  --bg-surface: #11151d;
+  --bg-subtle: #181c26;
+  --bg-hover: #1f2430;
+  --bg-active: rgba(99, 102, 241, 0.14);
+  --bg-callout: #151a24;
+  --border: #232836;
+  --border-strong: #32394a;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent: #818cf8;
+  --accent-hover: #a5b4fc;
+  --accent-text: #a5b4fc;
+  --code-bg: #1b202b;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, 0.6);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+/* Markdown Prose Styling */
+.notes-prose {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-primary);
+}
+
+.notes-prose > *:first-child {
+  margin-top: 0;
+}
+
+.notes-prose h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+.notes-prose h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  margin: 1.65rem 0 0.65rem;
+  color: var(--text-primary);
+  scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+.notes-prose h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.notes-prose p {
+  margin: 0.9rem 0;
+  color: var(--text-primary);
+}
+
+.notes-prose ul,
+.notes-prose ol {
+  margin: 0.85rem 0;
+  padding-left: 1.4rem;
+}
+
+.notes-prose li {
+  margin: 0.4rem 0;
+}
+
+.notes-prose li::marker {
+  color: var(--accent);
+}
+
+.notes-prose strong {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.notes-prose blockquote {
+  margin: 1.25rem 0;
+  padding: 0.9rem 1.15rem;
+  background-color: var(--bg-callout);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  color: var(--text-secondary);
+}
+
+.notes-prose blockquote p {
+  margin: 0.25rem 0;
+  color: inherit;
+}
+
+.notes-prose code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.87em;
+  background-color: var(--code-bg);
+  padding: 0.15em 0.4em;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+}
+
+.notes-prose pre {
+  margin: 1.25rem 0;
+  padding: 1rem 1.15rem;
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.notes-prose pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+.notes-prose hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+.notes-prose a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Responsive tables */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--bg-surface);
+}
+
+.notes-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  text-align: left;
+}
+
+.notes-prose th {
+  background-color: var(--bg-subtle);
+  font-weight: 600;
+  color: var(--text-primary);
+  padding: 0.7rem 0.95rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.notes-prose td {
+  padding: 0.65rem 0.95rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.notes-prose tr:last-child td {
+  border-bottom: none;
+}
+
+/* KaTeX overflow safety on mobile */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+  margin: 1.1rem 0 !important;
+}
+
+@media (max-width: 640px) {
+  .notes-prose {
+    font-size: 0.96rem;
+    line-height: 1.7;
+  }
+
+  .notes-prose h2 {
+    font-size: 1.28rem;
+    margin-top: 1.85rem;
+  }
+
+  .notes-prose h3 {
+    font-size: 1.08rem;
+  }
+}
