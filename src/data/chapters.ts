@@ -1,3 +1,6 @@
+import chapter02 from '../content/chapter-02.md?raw';
+import chapter03 from '../content/chapter-03.md?raw';
+import chapter04 from '../content/chapter-04.md?raw';
 import chapter05 from '../content/chapter-05.md?raw';
 import chapter06 from '../content/chapter-06.md?raw';
 import chapter07 from '../content/chapter-07.md?raw';
@@ -7,6 +10,75 @@ import chapter10 from '../content/chapter-10.md?raw';
 import type { Chapter, HeadingItem, SearchMatch } from '../types/chapter';
 
 export const chapters: Chapter[] = [
+  {
+    id: 'chapter-2',
+    number: '02',
+    title: 'Financial Statements & Financial Ratios',
+    subtitle: 'Balance Sheet, Income Statement, Cash Flows, Liquidity/Profitability/Leverage/Efficiency/Market Ratios, and DuPont Analysis.',
+    content: chapter02,
+    symbols: [
+      { symbol: '\\text{COGS}', meaning: 'Cost of Goods Sold' },
+      { symbol: 'EBIT', meaning: 'Earnings Before Interest and Taxes (Operating Profit)' },
+      { symbol: 'EBITDA', meaning: 'Earnings Before Interest, Taxes, Depreciation & Amortisation' },
+      { symbol: 'PBT, EBT', meaning: 'Profit / Earnings Before Tax' },
+      { symbol: 'PAT', meaning: 'Profit After Tax (Net Profit)' },
+      { symbol: 'EPS', meaning: 'Earnings Per Share' },
+      { symbol: 'CFO', meaning: 'Cash Flow from Operating Activities' },
+      { symbol: 'CFI', meaning: 'Cash Flow from Investing Activities' },
+      { symbol: 'CFF', meaning: 'Cash Flow from Financing Activities' },
+      { symbol: 'ROA', meaning: 'Return on Assets (Net Profit / Avg. Total Assets)' },
+      { symbol: 'ROE', meaning: 'Return on Equity (Net Profit / Avg. Equity)' },
+      { symbol: 'DSI', meaning: 'Days Sales in Inventory (365 / Inventory Turnover)' },
+      { symbol: 'BVPS', meaning: 'Book Value Per Share' },
+      { symbol: 'P/E', meaning: 'Price-Earnings Ratio (Share Price / EPS)' },
+    ],
+  },
+  {
+    id: 'chapter-3',
+    number: '03',
+    title: 'Time Value of Money',
+    subtitle: 'Compounding, Discounting, Annuities (Ordinary & Due), Perpetuities, and Growing Perpetuities.',
+    content: chapter03,
+    symbols: [
+      { symbol: 'PV', meaning: 'Present Value' },
+      { symbol: 'FV', meaning: 'Future Value' },
+      { symbol: 'r', meaning: 'Interest rate / discount rate per period (as decimal)' },
+      { symbol: 'n', meaning: 'Number of years / periods' },
+      { symbol: 'm', meaning: 'Compounding periods per year (e.g., 4 quarterly, 12 monthly)' },
+      { symbol: 'e', meaning: 'Euler’s number (~2.71828) for continuous compounding' },
+      { symbol: 'C, C_1', meaning: 'Periodic cash flow / payment (next-period payment for growing perpetuity)' },
+      { symbol: 'FVA', meaning: 'Future Value of an Ordinary Annuity' },
+      { symbol: 'FVAD', meaning: 'Future Value of an Annuity Due' },
+      { symbol: 'PVA', meaning: 'Present Value of an Ordinary Annuity' },
+      { symbol: 'PVAD', meaning: 'Present Value of an Annuity Due' },
+      { symbol: 'g', meaning: 'Constant growth rate (growing perpetuity)' },
+    ],
+  },
+  {
+    id: 'chapter-4',
+    number: '04',
+    title: 'Risk and Return',
+    subtitle: 'Mean, Variance, Std Dev, CV, Portfolio Risk, Diversification, Efficient Frontier, CML, CAPM/SML, and APT.',
+    content: chapter04,
+    symbols: [
+      { symbol: '\\bar{r}', meaning: 'Sample mean (historical average) return' },
+      { symbol: 's^2, s', meaning: 'Sample variance and sample standard deviation' },
+      { symbol: 'CV', meaning: 'Coefficient of Variation (s / r̄ — risk per unit return)' },
+      { symbol: 'E(R), \\hat{r}', meaning: 'Expected return from probability distribution' },
+      { symbol: 'P_i', meaning: 'Probability of state i' },
+      { symbol: '\\sigma^2, \\sigma', meaning: 'Variance and standard deviation (risk)' },
+      { symbol: 'w_i', meaning: 'Portfolio weight (proportion invested) in asset i' },
+      { symbol: '\\hat{r}_P, \\sigma_P', meaning: 'Expected return and standard deviation of portfolio' },
+      { symbol: '\\text{Cov}(A,B), \\sigma_{ij}', meaning: 'Covariance between assets A and B' },
+      { symbol: '\\rho_{A,B}', meaning: 'Correlation coefficient (−1 ≤ ρ ≤ 1)' },
+      { symbol: 'R_F, r_{RF}', meaning: 'Risk-free rate of return' },
+      { symbol: 'E(R_M), \\hat{r}_M', meaning: 'Expected return on the market portfolio' },
+      { symbol: '\\beta_i, \\beta_P', meaning: 'Asset beta and portfolio beta (systematic risk)' },
+      { symbol: '\\text{CML}', meaning: 'Capital Market Line (risk-return for efficient portfolios)' },
+      { symbol: '\\text{SML}', meaning: 'Security Market Line (CAPM relation)' },
+      { symbol: '\\text{APT}', meaning: 'Arbitrage Pricing Theory (multi-factor model)' },
+    ],
+  },
   {
     id: 'chapter-5',
     number: '05',
