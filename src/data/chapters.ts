@@ -1,5 +1,6 @@
 import chapter05 from '../content/chapter-05.md?raw';
 import chapter06 from '../content/chapter-06.md?raw';
+import chapter07 from '../content/chapter-07.md?raw';
 import type { Chapter, HeadingItem, SearchMatch } from '../types/chapter';
 
 export const chapters: Chapter[] = [
@@ -64,6 +65,36 @@ export const chapters: Chapter[] = [
       { symbol: 'R_m', meaning: 'Expected market return' },
       { symbol: '\\beta', meaning: 'Beta (sensitivity to market risk)' },
       { symbol: 'w_i', meaning: 'Weight (proportion) of capital source i' },
+    ],
+  },
+  {
+    id: 'chapter-7',
+    number: '07',
+    title: 'Financial and Operating Leverage',
+    subtitle: 'DOL, DFL, DCL, EBIT-EPS Indifference Point, EPS/ROE/ROI, and Risk-Return Trade-off.',
+    content: chapter07,
+    symbols: [
+      { symbol: 'D', meaning: 'Debt capital' },
+      { symbol: 'E', meaning: 'Equity capital' },
+      { symbol: 'INT', meaning: 'Annual interest payment' },
+      { symbol: 'Q', meaning: 'Quantity sold (units)' },
+      { symbol: 's', meaning: 'Selling price per unit' },
+      { symbol: 'v', meaning: 'Variable cost per unit' },
+      { symbol: 'F', meaning: 'Total fixed operating costs' },
+      { symbol: 'EBIT', meaning: 'Earnings before interest and taxes' },
+      { symbol: 'PBT, EBT', meaning: 'Profit / Earnings before tax (EBIT − INT)' },
+      { symbol: 'T', meaning: 'Corporate tax rate' },
+      { symbol: 'PAT', meaning: 'Profit after tax' },
+      { symbol: 'PDIV', meaning: 'Preference dividend' },
+      { symbol: 'N', meaning: 'Number of ordinary equity shares' },
+      { symbol: 'EPS', meaning: 'Earnings per share' },
+      { symbol: 'ROE', meaning: 'Return on equity' },
+      { symbol: 'ROI', meaning: 'Return on investment (EBIT / (D + E))' },
+      { symbol: 'DOL', meaning: 'Degree of operating leverage' },
+      { symbol: 'DFL', meaning: 'Degree of financial leverage' },
+      { symbol: 'DCL', meaning: 'Degree of combined leverage (DOL × DFL)' },
+      { symbol: '\\sigma', meaning: 'Standard deviation (absolute risk)' },
+      { symbol: 'CV', meaning: 'Coefficient of variation (risk per unit return)' },
     ],
   },
 ];
