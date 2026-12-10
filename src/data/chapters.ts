@@ -2,6 +2,7 @@ import chapter05 from '../content/chapter-05.md?raw';
 import chapter06 from '../content/chapter-06.md?raw';
 import chapter07 from '../content/chapter-07.md?raw';
 import chapter08 from '../content/chapter-08.md?raw';
+import chapter09 from '../content/chapter-09.md?raw';
 import type { Chapter, HeadingItem, SearchMatch } from '../types/chapter';
 
 export const chapters: Chapter[] = [
@@ -125,6 +126,36 @@ export const chapters: Chapter[] = [
       { symbol: 'A', meaning: 'Complete years before investment recovery' },
       { symbol: 'B', meaning: 'Unrecovered investment at start of recovery year' },
       { symbol: 'C', meaning: 'Cash inflow during the recovery year' },
+    ],
+  },
+  {
+    id: 'chapter-9',
+    number: '09',
+    title: 'Capital Market Basics',
+    subtitle: 'Primary & Secondary Markets, Money Market, Derivatives, Commodities, Exchanges, and SEBI.',
+    content: chapter09,
+    symbols: [
+      { symbol: '\\text{NIM}', meaning: 'New Issue Market (Primary Market)' },
+      { symbol: '\\text{IPO}', meaning: 'Initial Public Offering (unlisted company)' },
+      { symbol: '\\text{FPO}', meaning: 'Further Public Offering (listed company)' },
+      { symbol: '\\text{OFS}', meaning: 'Offer for Sale (existing shares sold)' },
+      { symbol: '\\text{T-Bills}', meaning: 'Treasury Bills (short-term govt. borrowing)' },
+      { symbol: '\\text{CD}', meaning: 'Certificate of Deposit' },
+      { symbol: '\\text{CP}', meaning: 'Commercial Paper' },
+      { symbol: '\\text{RBI}', meaning: 'Reserve Bank of India' },
+      { symbol: '\\text{ESOP}', meaning: 'Employee Stock Option Plan' },
+      { symbol: '\\text{LIBOR}', meaning: 'London Interbank Offered Rate (historical)' },
+      { symbol: '\\text{MIBOR}', meaning: 'Mumbai Interbank Offered Rate' },
+      { symbol: '\\text{FMC}', meaning: 'Forward Markets Commission (merged into SEBI)' },
+      { symbol: '\\text{MCX}', meaning: 'Multi Commodity Exchange' },
+      { symbol: '\\text{NCDEX}', meaning: 'National Commodity and Derivatives Exchange' },
+      { symbol: '\\text{NMCE}', meaning: 'National Multi-Commodity Exchange' },
+      { symbol: '\\text{NBOT}', meaning: 'National Board of Trade' },
+      { symbol: '\\text{BSE}', meaning: 'Bombay Stock Exchange' },
+      { symbol: '\\text{NSE}', meaning: 'National Stock Exchange' },
+      { symbol: '\\text{RSE}', meaning: 'Regional Stock Exchange' },
+      { symbol: '\\text{SEBI}', meaning: 'Securities and Exchange Board of India' },
+      { symbol: '\\text{ICDR}', meaning: 'Issue of Capital and Disclosure Requirements' },
     ],
   },
 ];
