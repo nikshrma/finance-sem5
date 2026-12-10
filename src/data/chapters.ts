@@ -3,6 +3,7 @@ import chapter06 from '../content/chapter-06.md?raw';
 import chapter07 from '../content/chapter-07.md?raw';
 import chapter08 from '../content/chapter-08.md?raw';
 import chapter09 from '../content/chapter-09.md?raw';
+import chapter10 from '../content/chapter-10.md?raw';
 import type { Chapter, HeadingItem, SearchMatch } from '../types/chapter';
 
 export const chapters: Chapter[] = [
@@ -156,6 +157,29 @@ export const chapters: Chapter[] = [
       { symbol: '\\text{RSE}', meaning: 'Regional Stock Exchange' },
       { symbol: '\\text{SEBI}', meaning: 'Securities and Exchange Board of India' },
       { symbol: '\\text{ICDR}', meaning: 'Issue of Capital and Disclosure Requirements' },
+    ],
+  },
+  {
+    id: 'chapter-10',
+    number: '10',
+    title: 'Dividend Policy',
+    subtitle: 'Walter, Gordon, MM Irrelevance, Bonus Shares, Stock Splits, Buybacks, and Formula Sheet.',
+    content: chapter10,
+    symbols: [
+      { symbol: 'DPS', meaning: 'Dividend per share' },
+      { symbol: 'EPS', meaning: 'Earnings per share' },
+      { symbol: 'b', meaning: 'Retention ratio (1 − Payout ratio)' },
+      { symbol: '1 - b', meaning: 'Dividend payout ratio' },
+      { symbol: 'g', meaning: 'Growth rate (b × r)' },
+      { symbol: 'r', meaning: 'Internal rate of return on retained investments' },
+      { symbol: 'K_e', meaning: 'Cost of equity' },
+      { symbol: 'P, P_0, P_1', meaning: 'Market price per share (current / end of period)' },
+      { symbol: 'D, D_1', meaning: 'Dividend per share (current / end of period)' },
+      { symbol: 'E', meaning: 'EPS (Walter/Gordon) or Total earnings (MM model)' },
+      { symbol: 'N', meaning: 'Number of existing equity shares' },
+      { symbol: 'm', meaning: 'Number of additional shares issued (MM model)' },
+      { symbol: 'I', meaning: 'Total investment budget required (MM model)' },
+      { symbol: 'FV', meaning: 'Face value per share (stock split)' },
     ],
   },
 ];
