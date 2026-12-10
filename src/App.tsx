@@ -6,6 +6,7 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   Search,
+  Sigma,
   Sun,
 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
@@ -13,6 +14,7 @@ import './App.css';
 import { MarkdownRenderer } from './components/MarkdownRenderer';
 import { SearchModal } from './components/SearchModal';
 import { Sidebar } from './components/Sidebar';
+import { SymbolsDrawer } from './components/SymbolsDrawer';
 import { chapters, extractHeadings } from './data/chapters';
 
 function parseHash(): { chapterId: string; headingId?: string } {
@@ -33,6 +35,7 @@ export function App() {
   const [desktopSidebarOpen, setDesktopSidebarOpen] = useState(true);
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [symbolsOpen, setSymbolsOpen] = useState(false);
   const [isDark, setIsDark] = useState<boolean>(() =>
     document.documentElement.classList.contains('dark')
   );
@@ -188,6 +191,19 @@ export function App() {
           </div>
 
           <div className="topbar-right">
+            {(activeChapter.symbols?.length ?? 0) > 0 && (
+              <button
+                type="button"
+                className={`symbols-trigger ${symbolsOpen ? 'active' : ''}`}
+                onClick={() => setSymbolsOpen((prev) => !prev)}
+                aria-label="Toggle chapter symbols"
+                title="Chapter symbols & full forms"
+              >
+                <Sigma size={15} />
+                <span>Symbols</span>
+              </button>
+            )}
+
             <button
               type="button"
               className="search-trigger"
@@ -266,6 +282,14 @@ export function App() {
         open={searchOpen}
         onClose={() => setSearchOpen(false)}
         onSelectResult={selectChapter}
+      />
+
+      <SymbolsDrawer
+        open={symbolsOpen}
+        chapterNumber={activeChapter.number}
+        chapterTitle={activeChapter.title}
+        symbols={activeChapter.symbols ?? []}
+        onClose={() => setSymbolsOpen(false)}
       />
     </div>
   );

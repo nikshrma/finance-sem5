@@ -4,12 +4,18 @@ export interface HeadingItem {
   level: 2 | 3;
 }
 
+export interface SymbolEntry {
+  symbol: string;
+  meaning: string;
+}
+
 export interface Chapter {
   id: string;
   number: string;
   title: string;
   subtitle?: string;
   content: string;
+  symbols?: SymbolEntry[];
 }
 
 export interface SearchMatch {
