@@ -1,6 +1,7 @@
 import chapter05 from '../content/chapter-05.md?raw';
 import chapter06 from '../content/chapter-06.md?raw';
 import chapter07 from '../content/chapter-07.md?raw';
+import chapter08 from '../content/chapter-08.md?raw';
 import type { Chapter, HeadingItem, SearchMatch } from '../types/chapter';
 
 export const chapters: Chapter[] = [
@@ -95,6 +96,35 @@ export const chapters: Chapter[] = [
       { symbol: 'DCL', meaning: 'Degree of combined leverage (DOL × DFL)' },
       { symbol: '\\sigma', meaning: 'Standard deviation (absolute risk)' },
       { symbol: 'CV', meaning: 'Coefficient of variation (risk per unit return)' },
+    ],
+  },
+  {
+    id: 'chapter-8',
+    number: '08',
+    title: 'Capital Budgeting',
+    subtitle: 'NPV, IRR, MIRR, Payback Period, Discounted Payback, and Formula Sheet.',
+    content: chapter08,
+    symbols: [
+      { symbol: 'NPV', meaning: 'Net Present Value' },
+      { symbol: 'IRR', meaning: 'Internal Rate of Return' },
+      { symbol: 'MIRR', meaning: 'Modified Internal Rate of Return' },
+      { symbol: 'PBP', meaning: 'Payback Period' },
+      { symbol: 'DPP', meaning: 'Discounted Payback Period' },
+      { symbol: 'C_t', meaning: 'Net cash inflow in year t' },
+      { symbol: 'C_0', meaning: 'Initial investment (year 0)' },
+      { symbol: 'r', meaning: 'Discount rate or cost of capital' },
+      { symbol: 't', meaning: 'Year of cash flow' },
+      { symbol: 'n', meaning: 'Project life (number of periods)' },
+      { symbol: 'PVF', meaning: 'Present Value Factor = 1 / (1 + r)^t' },
+      { symbol: 'PVIFA', meaning: 'Present Value Interest Factor of Annuity' },
+      { symbol: 'SV', meaning: 'Salvage value at end of project life' },
+      { symbol: 'L, U', meaning: 'Lower and upper discount rates for IRR interpolation' },
+      { symbol: 'NPV_L, NPV_U', meaning: 'Positive NPV at L and negative NPV at U' },
+      { symbol: 'FVCF', meaning: 'Future value of positive cash flows (at reinvestment rate)' },
+      { symbol: 'PVCF', meaning: 'Absolute PV of negative cash flows (at financing rate)' },
+      { symbol: 'A', meaning: 'Complete years before investment recovery' },
+      { symbol: 'B', meaning: 'Unrecovered investment at start of recovery year' },
+      { symbol: 'C', meaning: 'Cash inflow during the recovery year' },
     ],
   },
 ];
