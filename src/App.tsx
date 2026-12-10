@@ -259,29 +259,6 @@ export function App() {
               </footer>
             </article>
           </main>
-
-          {pageHeadings.length > 0 && (
-            <aside className="toc-rail" aria-label="On this page">
-              <div className="toc-sticky">
-                <div className="toc-title">On this page</div>
-                <ul className="toc-list">
-                  {pageHeadings.map((h) => (
-                    <li key={h.id}>
-                      <button
-                        type="button"
-                        className={`toc-link level-${h.level} ${
-                          activeHeadingId === h.id ? 'active' : ''
-                        }`}
-                        onClick={() => selectChapter(activeChapter.id, h.id)}
-                      >
-                        {h.text}
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </aside>
-          )}
         </div>
       </div>
 

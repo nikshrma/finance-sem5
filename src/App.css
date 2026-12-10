@@ -318,9 +318,8 @@
 .content-layout {
   display: flex;
   justify-content: center;
-  gap: 2.5rem;
   padding: 2rem 1.5rem 4rem;
-  max-width: 1180px;
+  max-width: 960px;
   width: 100%;
   margin: 0 auto;
 }
@@ -409,69 +408,6 @@
   font-size: 0.92rem;
   font-weight: 600;
   color: var(--text-primary);
-}
-
-/* Right-side TOC Rail (Wide screens) */
-.toc-rail {
-  width: 210px;
-  flex-shrink: 0;
-  display: none;
-}
-
-@media (min-width: 1180px) {
-  .toc-rail {
-    display: block;
-  }
-}
-
-.toc-sticky {
-  position: sticky;
-  top: calc(var(--header-height) + 28px);
-}
-
-.toc-title {
-  font-size: 0.72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  margin-bottom: 0.6rem;
-}
-
-.toc-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-left: 1px solid var(--border);
-}
-
-.toc-link {
-  width: 100%;
-  background: none;
-  border: none;
-  border-left: 2px solid transparent;
-  margin-left: -1px;
-  padding: 0.3rem 0 0.3rem 0.75rem;
-  text-align: left;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  cursor: pointer;
-  line-height: 1.35;
-}
-
-.toc-link.level-3 {
-  padding-left: 1.35rem;
-  font-size: 0.76rem;
-}
-
-.toc-link:hover {
-  color: var(--text-primary);
-}
-
-.toc-link.active {
-  color: var(--accent-text);
-  border-left-color: var(--accent);
-  font-weight: 500;
 }
 
 /* Search Modal */
