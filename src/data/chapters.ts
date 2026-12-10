@@ -1,4 +1,5 @@
 import chapter05 from '../content/chapter-05.md?raw';
+import chapter06 from '../content/chapter-06.md?raw';
 import type { Chapter, HeadingItem, SearchMatch } from '../types/chapter';
 
 export const chapters: Chapter[] = [
@@ -8,6 +9,13 @@ export const chapters: Chapter[] = [
     title: 'Capital Structure Theory and Policy',
     subtitle: 'NI, NOI, Traditional, MM (with & without tax), Miller, Trade-off Theory, and Formula Sheet.',
     content: chapter05,
+  },
+  {
+    id: 'chapter-6',
+    number: '06',
+    title: 'Cost of Capital',
+    subtitle: 'Cost of Debt, Preference Shares, Equity (DVM & CAPM), Retained Earnings, WACC, and Formula Sheet.',
+    content: chapter06,
   },
 ];
 
