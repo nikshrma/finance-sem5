@@ -54,13 +54,13 @@ Bonds and debentures can be issued at:
 For simple debt issued and repaid at par:
 
 $$
-\boxed{K_b = \frac{\text{Interest}}{\text{Principal}}}
+K_b = \frac{\text{Interest}}{\text{Principal}}
 $$
 
 Since interest payments are tax deductible, the effective after-tax cost of debt is lower:
 
 $$
-\boxed{K_d = K_b(1 - t)}
+K_d = K_b(1 - t)
 $$
 
 ### 2.2 Exact Cost of Debt
@@ -80,13 +80,13 @@ Debt having no fixed maturity date—the company pays interest indefinitely with
 - **Before tax:**
 
 $$
-\boxed{K_b = \frac{I}{SP}}
+K_b = \frac{I}{SP}
 $$
 
 - **After tax:**
 
 $$
-\boxed{K_d = \frac{I(1 - t)}{SP}}
+K_d = \frac{I(1 - t)}{SP}
 $$
 
 Where $SP$ is the net sale proceeds of debt.
@@ -100,13 +100,13 @@ Debt issued for a specified period, after which the principal is repaid.
 - **Approximate before-tax cost:**
 
 $$
-\boxed{K_b = \frac{I + \frac{M - P_b}{N}}{\frac{M + P_b}{2}}}
+K_b = \frac{I + \frac{M - P_b}{N}}{\frac{M + P_b}{2}}
 $$
 
 - **Approximate after-tax cost:**
 
 $$
-\boxed{K_d = \frac{I(1 - t) + \frac{M - P_b}{N}}{\frac{M + P_b}{2}}}
+K_d = \frac{I(1 - t) + \frac{M - P_b}{N}}{\frac{M + P_b}{2}}
 $$
 
 **Understanding the formula:**
@@ -139,7 +139,7 @@ $$
 Preference shares having no fixed maturity date:
 
 $$
-\boxed{K_p = \frac{D_p}{P_p}}
+K_p = \frac{D_p}{P_p}
 $$
 
 Where $D_p$ is the annual preference dividend, $P_p$ is the market/selling price, and $K_p$ is the cost of preference capital.
@@ -147,7 +147,7 @@ Where $D_p$ is the annual preference dividend, $P_p$ is the market/selling price
 **When flotation costs are involved:**
 
 $$
-\boxed{K_p = \frac{D_p}{P_p - f}} \qquad \text{or (as a proportion):} \qquad \boxed{K_p = \frac{D_p}{P_p(1 - f)}}
+K_p = \frac{D_p}{P_p - f} \qquad \text{or (as a proportion):} \qquad K_p = \frac{D_p}{P_p(1 - f)}
 $$
 
 Flotation costs are expenses incurred by the company while issuing securities.
@@ -157,7 +157,7 @@ Flotation costs are expenses incurred by the company while issuing securities.
 Preference shares having a fixed maturity period and redemption value:
 
 $$
-\boxed{K_p = \frac{D_p + \frac{M - P_b}{N}}{\frac{M + P_b}{2}}}
+K_p = \frac{D_p + \frac{M - P_b}{N}}{\frac{M + P_b}{2}}
 $$
 
 Where $M$ is redemption value, $P_b$ is net realised amount, and $N$ is the number of years.
@@ -179,7 +179,7 @@ Two major approaches:
 The return received by an equity shareholder consists of dividend income and capital gains (selling price − purchase price). For a single holding period:
 
 $$
-P_0 = \frac{D_1 + P_1}{1 + K_e} \implies \boxed{K_e = \frac{D_1 + P_1 - P_0}{P_0}}
+P_0 = \frac{D_1 + P_1}{1 + K_e} \implies K_e = \frac{D_1 + P_1 - P_0}{P_0}
 $$
 
 | Symbol | Meaning |
@@ -192,19 +192,19 @@ $$
 - **Case 1 — Constant dividend (zero growth):**
 
 $$
-\boxed{K_e = \frac{D}{P_0}}
+K_e = \frac{D}{P_0}
 $$
 
 - **Case 2 — Constant dividend growth (Gordon Growth Model):**
 
 $$
-P_0 = \frac{D_1}{K_e - g} \implies \boxed{K_e = \frac{D_1}{P_0} + g}
+P_0 = \frac{D_1}{K_e - g} \implies K_e = \frac{D_1}{P_0} + g
 $$
 
 Where $g$ is the annual dividend growth rate. If the current dividend $D_0$ is given, $D_1 = D_0(1 + g)$, so:
 
 $$
-\boxed{K_e = \frac{D_0(1 + g)}{P_0} + g}
+K_e = \frac{D_0(1 + g)}{P_0} + g
 $$
 
 This model assumes perpetual dividend growth and $K_e > g$.
@@ -216,7 +216,7 @@ This model assumes perpetual dividend growth and $K_e > g$.
 When a company issues fresh equity shares, flotation costs reduce the net amount received:
 
 $$
-\boxed{K_e = \frac{D_1}{P_0 - f} + g} \qquad \text{or (percentage):} \qquad \boxed{K_e = \frac{D_1}{P_0(1 - f)} + g}
+K_e = \frac{D_1}{P_0 - f} + g \qquad \text{or (percentage):} \qquad K_e = \frac{D_1}{P_0(1 - f)} + g
 $$
 
 Therefore, issuing new equity is generally more expensive than using existing equity or retained earnings.
@@ -224,7 +224,7 @@ Therefore, issuing new equity is generally more expensive than using existing eq
 **Calculating dividend growth rate:**
 
 $$
-\boxed{g = \left(\frac{D_{\text{last}}}{D_{\text{first}}}\right)^{1/n} - 1}
+g = \left(\frac{D_{\text{last}}}{D_{\text{first}}}\right)^{1/n} - 1
 $$
 
 Where $n$ is the number of elapsed growth periods.
@@ -234,7 +234,7 @@ Where $n$ is the number of elapsed growth periods.
 CAPM calculates the cost of equity using the risk-free rate and the compensation required for systematic risk (Security Market Line — expected return increases linearly with beta):
 
 $$
-\boxed{K_e = R_f + \beta(R_m - R_f)}
+K_e = R_f + \beta(R_m - R_f)
 $$
 
 | Symbol | Meaning |
@@ -259,7 +259,7 @@ $$
 **Reverse CAPM formulas** (when solving for a missing variable):
 
 $$
-\boxed{R_m = R_f + \frac{K_e - R_f}{\beta}} \qquad \boxed{\beta = \frac{K_e - R_f}{R_m - R_f}} \qquad \boxed{R_f = \frac{K_e - \beta R_m}{1 - \beta}}
+R_m = R_f + \frac{K_e - R_f}{\beta} \qquad \beta = \frac{K_e - R_f}{R_m - R_f} \qquad R_f = \frac{K_e - \beta R_m}{1 - \beta}
 $$
 
 ### Dividend Valuation Approach vs CAPM
@@ -276,13 +276,13 @@ $$
 Retained earnings are profits kept for reinvestment instead of being distributed as dividends. Although there is no explicit cash payment, they carry an **opportunity cost**—shareholders could have received those earnings as dividends and invested them elsewhere.
 
 $$
-\boxed{K_r = K_e}
+K_r = K_e
 $$
 
 When flotation costs are involved, external equity is more expensive than retained earnings. Using the simplified flotation-cost adjustment:
 
 $$
-\boxed{K_{\text{external}} = \frac{K_r}{1 - f}} \qquad \text{or} \qquad \boxed{K_r = K_{\text{external}}(1 - f)}
+K_{\text{external}} = \frac{K_r}{1 - f} \qquad \text{or} \qquad K_r = K_{\text{external}}(1 - f)
 $$
 
 > **Conclusion:** Retained earnings are not free, but they avoid the flotation costs of issuing new equity.
@@ -292,13 +292,13 @@ $$
 WACC represents the overall cost of financing a company from different sources of capital, weighted by each source's proportion in total capital:
 
 $$
-\boxed{WACC = \sum_{i=1}^{n} w_i K_i}
+WACC = \sum_{i=1}^{n} w_i K_i
 $$
 
 For a company financed through debt, equity, preference shares, and retained earnings:
 
 $$
-\boxed{WACC = w_d K_d + w_e K_e + w_p K_p + w_r K_r}
+WACC = w_d K_d + w_e K_e + w_p K_p + w_r K_r
 $$
 
 *Note: $K_d$ is the **after-tax** cost of debt.*

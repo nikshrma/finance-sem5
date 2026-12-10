@@ -150,7 +150,7 @@ The traditional approach is an **intermediate approach** between NI and NOI. It 
 The value of a firm is independent of its capital structure:
 
 $$
-\boxed{V_L = V_U}
+V_L = V_U
 $$
 
 Where $V_L$ is the value of a levered firm and $V_U$ is the value of an unlevered firm.
@@ -177,7 +177,7 @@ The firm's value depends on its operating income and business risk, not on how i
 The cost of equity of a levered firm increases with its debt-equity ratio:
 
 $$
-\boxed{K_e = K_o + (K_o - K_d)\frac{D}{S}}
+K_e = K_o + (K_o - K_d)\frac{D}{S}
 $$
 
 - $K_o$: Overall cost of capital.
@@ -187,7 +187,7 @@ $$
 **Example:** Given $K_o = 15\%$, $K_d = 10\%$, and $D/S = 2$:
 
 $$
-K_e = 15 + (15 - 10) \times 2 = \boxed{25\%}
+K_e = 15 + (15 - 10) \times 2 = 25\%
 $$
 
 The increase in cost of equity exactly offsets the benefit of cheaper debt, keeping WACC constant.
@@ -210,13 +210,13 @@ When corporate taxes are introduced, debt becomes advantageous because **interes
 The reduction in corporate tax liability due to interest payments:
 
 $$
-\boxed{\text{Annual tax shield} = I \times T = D K_d T}
+\text{Annual tax shield} = I \times T = D K_d T
 $$
 
 For permanent debt:
 
 $$
-PV(\text{Tax shield}) = \frac{D K_d T}{K_d} = \boxed{DT}
+PV(\text{Tax shield}) = \frac{D K_d T}{K_d} = DT
 $$
 
 ### Proposition I, II, and WACC with Tax
@@ -224,7 +224,7 @@ $$
 - **Proposition I with tax:**
 
 $$
-\boxed{V_L = V_U + DT}
+V_L = V_U + DT
 $$
 
 $$
@@ -236,13 +236,13 @@ $$
 - **Proposition II with tax:**
 
 $$
-\boxed{K_e = K_u + (K_u - K_d)(1 - T)\frac{D}{S}}
+K_e = K_u + (K_u - K_d)(1 - T)\frac{D}{S}
 $$
 
 - **WACC with tax:**
 
 $$
-\boxed{K_o = K_e\frac{S}{V} + K_d(1 - T)\frac{D}{V}}
+K_o = K_e\frac{S}{V} + K_d(1 - T)\frac{D}{V}
 $$
 
 ### Worked Example
@@ -255,7 +255,7 @@ Given: $V_U = ₹10,00,000$, Debt $D = ₹4,00,000$, $K_d = 10\%$, Tax rate $T =
 - Levered firm value:
 
 $$
-V_L = 10,00,000 + 1,20,000 = \boxed{₹11,20,000}
+V_L = 10,00,000 + 1,20,000 = \text{₹}11,20,000
 $$
 
 ### Assumptions and Limitations
@@ -307,7 +307,7 @@ A firm should balance the **benefits of debt** against the **costs associated wi
 | Reduced managerial misuse of free cash flow | Agency costs, higher financial risk, reduced flexibility |
 
 $$
-\boxed{V_L = V_U + PV(\text{Tax shield}) - PV(\text{Financial distress costs})}
+V_L = V_U + PV(\text{Tax shield}) - PV(\text{Financial distress costs})
 $$
 
 At the optimum capital structure:
