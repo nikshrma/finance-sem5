@@ -45,53 +45,45 @@ export function SymbolsDrawer({
   if (!open) return null;
 
   return (
-    <div
-      className="symbols-backdrop"
-      onClick={onClose}
-      role="dialog"
-      aria-modal="true"
+    <aside
+      className="symbols-popover"
+      role="region"
       aria-label={`Symbols for Chapter ${chapterNumber}`}
     >
-      <aside className="symbols-drawer" onClick={(e) => e.stopPropagation()}>
-        <div className="symbols-handle-bar mobile-only" aria-hidden="true">
-          <span className="symbols-handle" />
+      <div className="symbols-header">
+        <div className="symbols-title-wrap">
+          <span className="symbols-eyebrow">
+            <BookOpen size={12} /> Ch {chapterNumber} Symbols
+          </span>
+          <h2 className="symbols-heading">{chapterTitle}</h2>
         </div>
+        <button
+          type="button"
+          className="icon-btn"
+          onClick={onClose}
+          aria-label="Close symbols window"
+        >
+          <X size={16} />
+        </button>
+      </div>
 
-        <div className="symbols-header">
-          <div className="symbols-title-wrap">
-            <span className="symbols-eyebrow">
-              <BookOpen size={13} /> Ch {chapterNumber} Symbols
-            </span>
-            <h2 className="symbols-heading">{chapterTitle}</h2>
-          </div>
-          <button
-            type="button"
-            className="icon-btn"
-            onClick={onClose}
-            aria-label="Close symbols panel"
-          >
-            <X size={18} />
-          </button>
-        </div>
-
-        <div className="symbols-body">
-          {renderedSymbols.length === 0 ? (
-            <div className="symbols-empty">No symbols listed for this chapter yet.</div>
-          ) : (
-            <ul className="symbols-list">
-              {renderedSymbols.map((item) => (
-                <li key={item.symbol} className="symbol-row">
-                  <span
-                    className="symbol-badge"
-                    dangerouslySetInnerHTML={{ __html: item.html }}
-                  />
-                  <span className="symbol-meaning">{item.meaning}</span>
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-      </aside>
-    </div>
+      <div className="symbols-body">
+        {renderedSymbols.length === 0 ? (
+          <div className="symbols-empty">No symbols listed for this chapter yet.</div>
+        ) : (
+          <ul className="symbols-list">
+            {renderedSymbols.map((item) => (
+              <li key={item.symbol} className="symbol-row">
+                <span
+                  className="symbol-badge"
+                  dangerouslySetInnerHTML={{ __html: item.html }}
+                />
+                <span className="symbol-meaning">{item.meaning}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </aside>
   );
 }

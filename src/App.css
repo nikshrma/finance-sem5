@@ -575,65 +575,43 @@
   -webkit-box-orient: vertical;
 }
 
-/* Symbols Drawer (Right on Desktop, Bottom Sheet on Mobile) */
-.symbols-backdrop {
+/* Floating Symbols Popover (Non-blocking, independently scrollable) */
+.symbols-popover {
   position: fixed;
-  inset: 0;
-  z-index: 55;
-  background-color: rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(2px);
-  display: flex;
-  justify-content: flex-end;
-}
-
-.symbols-drawer {
-  width: min(360px, 92vw);
-  height: 100%;
+  top: calc(var(--header-height) + 8px);
+  right: 16px;
+  z-index: 45;
+  width: min(320px, calc(100vw - 24px));
+  max-height: min(440px, 65vh);
   background-color: var(--bg-surface);
-  border-left: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
   box-shadow: var(--shadow-lg);
   display: flex;
   flex-direction: column;
-  animation: slideInRight 0.18s ease-out;
+  overflow: hidden;
+  animation: popIn 0.14s ease-out;
 }
 
-@keyframes slideInRight {
+@keyframes popIn {
   from {
-    transform: translateX(100%);
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
   }
   to {
-    transform: translateX(0);
+    opacity: 1;
+    transform: translateY(0) scale(1);
   }
-}
-
-@keyframes slideInUp {
-  from {
-    transform: translateY(100%);
-  }
-  to {
-    transform: translateY(0);
-  }
-}
-
-.symbols-handle-bar {
-  justify-content: center;
-  padding-top: 0.6rem;
-}
-
-.symbols-handle {
-  width: 38px;
-  height: 4px;
-  border-radius: 999px;
-  background-color: var(--border-strong);
 }
 
 .symbols-header {
-  padding: 0.95rem 1.1rem;
+  padding: 0.7rem 0.85rem;
   border-bottom: 1px solid var(--border);
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 0.5rem;
+  flex-shrink: 0;
 }
 
 .symbols-title-wrap {
@@ -643,34 +621,38 @@
 .symbols-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.3rem;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--accent-text);
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.15rem;
 }
 
 .symbols-heading {
   margin: 0;
-  font-size: 0.98rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-primary);
-  line-height: 1.3;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .symbols-body {
   flex: 1;
   overflow-y: auto;
-  padding: 0.75rem 1rem 1.5rem;
+  overscroll-behavior: contain;
+  padding: 0.55rem 0.65rem 0.75rem;
 }
 
 .symbols-empty {
-  padding: 2rem 0.5rem;
+  padding: 1.25rem 0.5rem;
   text-align: center;
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   color: var(--text-muted);
 }
 
@@ -680,36 +662,36 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
+  gap: 0.35rem;
 }
 
 .symbol-row {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  padding: 0.55rem 0.65rem;
-  border-radius: 9px;
+  gap: 0.55rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: 7px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border);
 }
 
 .symbol-badge {
-  min-width: 72px;
-  padding: 0.25rem 0.5rem;
-  border-radius: 6px;
+  min-width: 60px;
+  padding: 0.18rem 0.4rem;
+  border-radius: 5px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border);
   color: var(--accent-text);
-  font-size: 0.88rem;
+  font-size: 0.8rem;
   font-weight: 600;
   text-align: center;
   flex-shrink: 0;
 }
 
 .symbol-meaning {
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   color: var(--text-secondary);
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 /* Responsive / Mobile */
@@ -787,19 +769,9 @@
     align-items: flex-start;
   }
 
-  .symbols-backdrop {
-    align-items: flex-end;
-    justify-content: center;
-  }
-
-  .symbols-drawer {
-    width: 100%;
-    height: auto;
-    max-height: 72vh;
-    border-left: none;
-    border-top: 1px solid var(--border);
-    border-radius: 16px 16px 0 0;
-    animation: slideInUp 0.2s ease-out;
+  .symbols-popover {
+    right: 12px;
+    max-height: 46vh;
   }
 
   .symbols-trigger span {
