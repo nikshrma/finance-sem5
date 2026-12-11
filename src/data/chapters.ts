@@ -1,3 +1,4 @@
+import chapter01 from '../content/chapter-01.md?raw';
 import chapter02 from '../content/chapter-02.md?raw';
 import chapter03 from '../content/chapter-03.md?raw';
 import chapter04 from '../content/chapter-04.md?raw';
@@ -10,6 +11,26 @@ import chapter10 from '../content/chapter-10.md?raw';
 import type { Chapter, HeadingItem, SearchMatch } from '../types/chapter';
 
 export const chapters: Chapter[] = [
+  {
+    id: 'chapter-1',
+    number: '01',
+    title: 'Intro to Corporate Finance & Business Org',
+    subtitle: 'Scope, Wealth Maximisation, 3 Financial Decisions, Governance, and Sole Proprietorship vs Partnership vs Corporation.',
+    content: chapter01,
+    symbols: [
+      { symbol: '\\text{SME}', meaning: 'Small and Medium Enterprise' },
+      { symbol: '\\text{NPV}', meaning: 'Net Present Value (most theoretically sound capital budgeting method)' },
+      { symbol: '\\text{IRR}', meaning: 'Internal Rate of Return' },
+      { symbol: '\\text{PI}', meaning: 'Profitability Index' },
+      { symbol: '\\text{TVM}', meaning: 'Time Value of Money' },
+      { symbol: 'PV, FV', meaning: 'Present Value and Future Value' },
+      { symbol: 'r, n', meaning: 'Discount rate and number of periods' },
+      { symbol: '\\beta', meaning: 'Beta (systematic / market risk measure)' },
+      { symbol: '\\text{CAPM}', meaning: 'Capital Asset Pricing Model' },
+      { symbol: '\\text{ESG}', meaning: 'Environmental, Social, and Governance' },
+      { symbol: '\\text{FinTech}', meaning: 'Financial Technology' },
+    ],
+  },
   {
     id: 'chapter-2',
     number: '02',
